@@ -1,4 +1,4 @@
-**Objectives**
+**Initiatives**
 
 [Streamline Development](https://github.com/code11/engine/wiki/Streamline-development)
 
