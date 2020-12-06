@@ -17,7 +17,5 @@
 * Fosters experimentation and exploration
 * Important selling point for the framework which would lead to faster adoption by the community
 
-**Priority**: High
-
 Discussion:
 As **developers **get more comfortable using the Engine, the velocity of development increases and they soon reach the limitation for their development tools.
