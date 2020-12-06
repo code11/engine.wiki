@@ -14,8 +14,6 @@
 * Reduces projects complexity
 * Removal of repetitive tasks
 
-**Priority**: Medium 
-
 **Discussion**:
 
 As engine usage became more and more present in C11 development, patterns started to emerge and so did the need of having a components/pattenr library
