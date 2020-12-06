@@ -1,5 +1,5 @@
 **Objectives**
 
-[Streamline Development](https://github.com/code11/engine/wiki/Streamline-the-development-feedback-loop)
+[Streamline Development](https://github.com/code11/engine/wiki/Streamline-development)
 
-[Implement Patterns](https://github.com/code11/engine/wiki/Provide-implementations-for-common-Engine-patterns)
+[Implement Patterns](https://github.com/code11/engine/wiki/Implement-patterns)
