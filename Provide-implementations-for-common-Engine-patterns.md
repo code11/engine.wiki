@@ -1,4 +1,4 @@
-**Objectives**: Identify and implement common used patterns in application development
+**Objectives**: Identify and implement commonly used patterns in application development
 
 **Motivation**: A lot of time is wasted on implementing the same functionality over and over again across projects.
 
@@ -17,5 +17,6 @@
 **Priority**: Medium 
 
 **Discussion**:
-As engine usage became more and more present in C11 development patterns started to emerge and so did the need of having such a components library
+
+As engine usage became more and more present in C11 development, patterns started to emerge and so did the need of having a components/pattenr library
 
