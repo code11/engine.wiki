@@ -8,7 +8,7 @@
 * Out of the box functionality
 * Develop once, run anywhere
 * No maintainability required on every project for the same feature
-*Increased Quality
+* Increased Quality
 
 **Developer experience**:
 * Reduces projects complexity
